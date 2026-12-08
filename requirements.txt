@@ -1,0 +1,4 @@
+numpy>=1.24
+numba>=0.58        # JIT compilation of the alignment/index kernels (strongly recommended)
+psutil>=5.9        # optional: per-stage memory measurement
+matplotlib>=3.7    # optional: scalability plots
